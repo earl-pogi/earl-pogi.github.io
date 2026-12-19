@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  name             : "Earl Caballero"
+  pronouns         : # example: "he/him"  
+  bio              : "Molecular biology, biotechnology, developmental biology, marine invertebrate zoology"
+  location         : "Quezon City 1101, Metro Manila, Philippines"
+  employer         : "University of the Philippines Diliman"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "dacaballero1@up.edu.ph" 
 
   # Academic websites
   academia         : # URL
