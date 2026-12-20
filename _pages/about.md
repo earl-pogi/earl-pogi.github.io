@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am **Earl Caballero**, a graduate student pursuing an MS in Molecular Biology and Biotechnology at the **University of the Philippines Diliman**.
+I am **Earl**, a graduate student pursuing an MS in Molecular Biology and Biotechnology at the **University of the Philippines Diliman**.
 
 My academic interests lie at the intersection of **molecular biology, developmental biology, epigenetics, and bioinformatics**. I am particularly interested in understanding how DNA methylation controls regeneration in annelids.
 
