@@ -9,6 +9,14 @@ tags:
   - DNA damage
 ---
 
+<div>
+<video controls muted loop playsinline preload="metadata" style="width: 100%; height: auto;" aria-label="Time-lapse movie of a germ cell in the mouse hindgut repeatedly extending and retracting thin protrusions over about three hours.">
+  <source src="/images/pgc-protrusions.mp4#t=0.1" type="video/mp4">
+  <a href="/images/pgc-protrusions.mp4">Watch the movie of a migrating germ cell (MP4)</a>
+</video>
+</div>
+*A PGC in the hindgut endoderm extending actin-rich protrusions (arrows), filmed over about 3 hours in an E9.5 hindgut explant. In the left panel, PGCs are magenta (Sox2-eGFP) and actin is green (LifeAct-RFP). Movie S3 of Goodwin et al. 2026, CC BY 4.0.*
+
 Before an organism comes to life, a group of cells is set aside early in development. These cells are called primordial germ cells (PGCs). These cells are located away from the future gonads and must therefore migrate. During their journey, they must squeeze through the developing embryo and, in the process, accumulate DNA mutations due to nuclear deformation. 
 
 This can lead to infertility or development of germ cell tumors. A study by Katharine Goodwin, Theresa Anne Emrich, Sebastian Arnold, and Katie McDole, published in *Science Advances* in March 2026, followed mouse PGCs along this route.
