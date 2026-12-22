@@ -1,5 +1,5 @@
 ---
-title: "The risky first journey of the cells that become eggs and sperm"
+title: "The journey of primordial germ cells (PGCs)"
 date: 2026-12-22
 permalink: /posts/2026/12/germ-cell-migration/
 excerpt: "Mouse germ cells squeeze through ever tighter tissue on their way to the future ovaries and testes, and they pick up DNA damage as they go."
@@ -9,59 +9,45 @@ tags:
   - DNA damage
 ---
 
-Every mouse, and every person, starts from an egg and a sperm. Those cells trace back to a small group of founders called primordial germ cells, or PGCs, which are set aside very early in the embryo. They form far from where they are needed, so they have to crawl through the embryo's growing tissues to the spots where the ovaries or testes will later develop.
+Before an organism comes to life, a group of cells is set aside early in development. These cells are called primordial germ cells (PGCs). These cells are located away from the future gonads and must therefore migrate. During their journey, they must squeeze through the developing embryo and, in the process, accumulate DNA mutations due to nuclear deformation. 
 
-Cells that never arrive can die, which can lead to infertility, or give rise to germ cell tumors. A study by Katharine Goodwin, Theresa Anne Emrich, Sebastian Arnold and Katie McDole, published in *Science Advances* in March 2026, followed mouse PGCs along this route. It found that the trip gets tighter as it goes on, and that the cells build up DNA damage on the way.
+This can lead to infertility or development of germ cell tumors. A study by Katharine Goodwin, Theresa Anne Emrich, Sebastian Arnold, and Katie McDole, published in *Science Advances* in March 2026, followed mouse PGCs along this route.
 
-## Two days through a changing embryo
+## A 2-day migration
 
-The team studied mouse embryos from day 7.5 to day 9.5 after conception. At day 7.5, PGCs move through a layer called the mesoderm and into the endoderm, the layer that will form the gut. They stay there while it folds into a tube, the hindgut. Around day 9.5 they push back out and cross a tissue called the mesentery to reach the gonadal ridges, the future ovaries or testes.
+The team studied migration of mouse PGCs through the developing embryo from E7.5 to E9.5. These cells crawl by extending actin-rich protrusions. Their journey starts with exit from the epiblast, through the mesoderm, and into the endoderm. From E7.5 to E9.5, they remain in the endoderm, which transforms into a tube that gives rise to hindgut endoderm. At E9.5, PGCs migrate out of the hindgut through the mesentery to the future gonads, the gonadal ridges. 
 
 ![Three drawings of a mouse embryo at days 7.5, 8.5 and 9.5, with germ cells marked in pink moving from the outer layers into the hindgut and toward the gonadal ridge.](/images/germ-cells/journey.jpg)
 
 *The route of the PGCs (pink) from day 7.5 to day 9.5. "E" means embryonic day. Cropped from Figure 1A of Goodwin et al. 2026, CC BY 4.0.*
 
-The researchers filmed living embryos and pieces of hindgut kept alive in culture. PGCs crawled by pushing out long protrusions rich in actin, the protein that builds much of a cell's internal scaffolding. When a drug blocked actin assembly, new protrusions stopped forming.
+When embryos were treated with cytochalasin D, a drug that disrupts actin polymerization, new protrusions stopped forming and existing ones persisted but did not change. The mode of migration of mouse PGCs differs from that of other models, such as zebrafish and fruit flies. Zebrafish use an amoeboid migration mode, with a large bleb at the cell front, while fruit fly PGCs utilized retrograde flow of actin along the cell length. Therefore, fish and flies do not parallel how mammalian PGCs migrate. The team also found that mouse PGCs make their own laminin, which could help them migrate by providing their own pathways, but the study did not test this.
 
-They kept this crawling style in every tissue. Zebrafish PGCs move differently, with a large rounded bulge called a bleb at the front, and fruit fly PGCs rely on actin flowing backward along the cell. Fish and flies are therefore an incomplete guide to how mammalian germ cells travel.
+## The gaps shrink, and the walls thicken
 
-Mouse PGCs also make some laminin, one of the proteins in the mesh between cells. The authors suggest that this may help the cells lay down their own track, though the study did not test that directly.
-
-## The gaps shrink and the walls thicken
-
-When PGCs enter the endoderm at day 7.5, the basement membrane (a thin protein sheet beneath it) is still patchy, and some cells wander in and out. By day 9.5 the sheet is thicker and more continuous. PGCs leaving the gut now have to squeeze through it. They first send a long, thin protrusion across, which widens just before the rest of the cell follows.
-
-The space between cells shrinks too. At day 7.5, gaps in the mesoderm were about 30% as wide as a PGC. By day 9.5 they were 6% as wide in the endoderm and 9% in the mesentery. The tissue around the cells also became stiffer over the same period.
-
-The nucleus, which holds the DNA, has to fit through as well. Nuclei stretched much more at day 9.5 than at day 7.5. In some cases a cell broke apart straight after leaving the gut, and one PGC's nucleus had split in two. Such ruptures were rare, at under 1% of cells.
+As development proceeds, the intercellular spaces shrink, and tissue stiffness increases around migrating mouse PGCs. This increases physical confinement around migrating PGCs. At E7.5, the basement membrane of endoderm is thin and discontinuous, allowing PGCs to migrate and exit easily, but at E9.5 the basement membrane becomes thicker and continuous, making it difficult for PGCs to migrate. To exit the hindgut endoderm and enter the surrounding mesentery, PGCs extend actin-rich protrusions that widen immediately before the rest of the cell body exits. As PGCs squeeze between cells, their nuclei deform, which can significantly affect genetic fidelity. Some cells failed and broke apart immediately after leaving the hindgut, though this fragmentation was reported in under 1% of cells. 
 
 ## Tighter spaces, more damage
 
-To test whether tight spaces were causing the trouble, the team treated hindgut pieces with GM6001. This drug blocks enzymes that cells use to cut through the surrounding mesh. The gaps narrowed, the PGCs kept trying to migrate, and more of them fell apart.
+To test whether physical confinement results in cell fragmentation, the team treated hindgut endoderm with GM6001, an inhibitor of matrix metalloproteinases (MMPs). These proteins remodel the extracellular matrix by clearing pathways for cell migration. Treatment increased the narrowing of intercellular spaces, making it harder for PGCs to migrate through, and increased cell fragmentation. 
 
 ![Time-lapse images of germ cells over 20 minutes with and without the drug GM6001, beside a bar chart in which more treated cells are fragmenting.](/images/germ-cells/squeeze.jpg)
 
 *Migrating PGCs in control tissue given only the drug's solvent (DMSO, top) and with the drug GM6001 (bottom). The chart shows the share of cells that stayed put, migrated or fragmented. Cropped from Figure 4J and 4K of Goodwin et al. 2026, CC BY 4.0.*
 
-The researchers then looked for γH2AX, a marker that gathers at sites of DNA damage. They saw no build-up at day 7.5. By day 9.5, roughly 13% of PGCs in the mesentery had more than 10 damage spots, compared with about 2% of the neighboring body cells. (These two percentages, and the pair below, are read off the paper's graphs, so they are approximate.)
+The researchers then tested for DNA damage by looking at three markers: γH2AX, RPA32, and 53BP1. At E7.5, no DNA damage accumulation was detected, but by E9.5 a higher incidence of DNA damage was recorded. 
 
 ![Microscope images of germ cells at days 7.5, 8.5 and 9.5 with DNA damage spots, beside a chart in which the share of damaged germ cells rises to about 13 percent at day 9.5.](/images/germ-cells/damage.jpg)
 
 *DNA damage spots (γH2AX, green in the top row and white below) in PGCs, and the percentage of cells with more than 10 spots. Meso, endo and mes are short for mesoderm, endoderm and mesentery. Cropped from Figure 5A and 5B of Goodwin et al. 2026, CC BY 4.0.*
 
-Narrowing the gaps with GM6001 raised the share of heavily marked PGCs in cultured hindguts from about 27% to about 48%. Neighboring cells showed no such rise.
-
 ## A softer nucleus might help
 
-PGCs may have a way to cope. The nucleus is lined by a mesh of proteins called lamins, which affect how stiff it is. From day 8.5, PGCs had much less of one of these, Lamin B1, than their neighbors did. Their nuclei were also more wrinkled.
-
-A thinner lining could make the nucleus softer and easier to squeeze through a gap. That remains a hypothesis, because the team did not measure the stiffness of the nuclei. The authors suggest forcing PGCs to make extra Lamin B1 as one way to investigate it.
+To compensate for DNA damage as mouse PGCs migrate through the developing embryo, the PGCs reduce their lamin contents. Lamins are proteins found in the nuclear envelope that determine the stiffness of the nucleus. As compared to PGC’s neighboring somatic cells, depletion of lamins, particularly Lamin B1, was observed. This depletion was thought to contribute to nuclear flexibility as PGCs squeeze between cells. Morphologically, PGCs have more wrinkled nuclear membranes, as evidenced by a larger number of nuclear envelope invaginations. The team did not measure nuclear stiffness. 
 
 ## What we still don't know
 
-The link between confinement and damage rests partly on a drug used on tissue in a dish. Even without the drug, cultured hindguts had a higher share of damaged PGCs (about 27%) than intact embryos did (about 13%), so the culture numbers should not be read as the natural rate. GM6001 also blocks a whole family of enzymes, and could affect cells in ways other than narrowing the gaps.
-
-The study does not show what happens to the damaged cells. They may repair their DNA, or they may be removed before they can become eggs or sperm. The authors point to earlier work in mice lacking certain DNA repair genes, in which PGCs accumulate damage and die while other cells are unaffected. That suggests repair normally matters a great deal in these cells. Whether any mistakes slip through and reach the next generation is an open question, and the work was done in mice, so it cannot tell us how human germ cells fare.
+GM6001 also blocks an entire family of enzymes and could affect cells in ways other than narrowing intercellular spaces. The paper didn’t discuss other effects. We also don’t know what happens to damaged cells. Are they repaired, or removed by apoptosis, before they become eggs or sperm? It is also interesting to think about what would happen if repair results in mutations that persist in the germline; this remains a black box in this field. 
 
 ## Source
 
