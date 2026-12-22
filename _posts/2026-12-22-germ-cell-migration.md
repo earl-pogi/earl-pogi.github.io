@@ -17,7 +17,7 @@ This can lead to infertility or development of germ cell tumors. A study by Kath
 
 The team studied migration of mouse PGCs through the developing embryo from E7.5 to E9.5. These cells crawl by extending actin-rich protrusions. Their journey starts with exit from the epiblast, through the mesoderm, and into the endoderm. From E7.5 to E9.5, they remain in the endoderm, which transforms into a tube that gives rise to hindgut endoderm. At E9.5, PGCs migrate out of the hindgut through the mesentery to the future gonads, the gonadal ridges. 
 
-![Three drawings of a mouse embryo at days 7.5, 8.5 and 9.5, with germ cells marked in pink moving from the outer layers into the hindgut and toward the gonadal ridge.](/images/germ-cells/journey.jpg)
+![Three drawings of a mouse embryo at days 7.5, 8.5 and 9.5, with germ cells marked in pink moving from the outer layers into the hindgut and toward the gonadal ridge.](/images/journey.jpg)
 
 *The route of the PGCs (pink) from day 7.5 to day 9.5. "E" means embryonic day. Cropped from Figure 1A of Goodwin et al. 2026, CC BY 4.0.*
 
@@ -31,13 +31,13 @@ As development proceeds, the intercellular spaces shrink, and tissue stiffness i
 
 To test whether physical confinement results in cell fragmentation, the team treated hindgut endoderm with GM6001, an inhibitor of matrix metalloproteinases (MMPs). These proteins remodel the extracellular matrix by clearing pathways for cell migration. Treatment increased the narrowing of intercellular spaces, making it harder for PGCs to migrate through, and increased cell fragmentation. 
 
-![Time-lapse images of germ cells over 20 minutes with and without the drug GM6001, beside a bar chart in which more treated cells are fragmenting.](/images/germ-cells/squeeze.jpg)
+![Time-lapse images of germ cells over 20 minutes with and without the drug GM6001, beside a bar chart in which more treated cells are fragmenting.](/images/squeeze.jpg)
 
 *Migrating PGCs in control tissue given only the drug's solvent (DMSO, top) and with the drug GM6001 (bottom). The chart shows the share of cells that stayed put, migrated or fragmented. Cropped from Figure 4J and 4K of Goodwin et al. 2026, CC BY 4.0.*
 
 The researchers then tested for DNA damage by looking at three markers: γH2AX, RPA32, and 53BP1. At E7.5, no DNA damage accumulation was detected, but by E9.5 a higher incidence of DNA damage was recorded. 
 
-![Microscope images of germ cells at days 7.5, 8.5 and 9.5 with DNA damage spots, beside a chart in which the share of damaged germ cells rises to about 13 percent at day 9.5.](/images/germ-cells/damage.jpg)
+![Microscope images of germ cells at days 7.5, 8.5 and 9.5 with DNA damage spots, beside a chart in which the share of damaged germ cells rises to about 13 percent at day 9.5.](/images/damage.jpg)
 
 *DNA damage spots (γH2AX, green in the top row and white below) in PGCs, and the percentage of cells with more than 10 spots. Meso, endo and mes are short for mesoderm, endoderm and mesentery. Cropped from Figure 5A and 5B of Goodwin et al. 2026, CC BY 4.0.*
 
