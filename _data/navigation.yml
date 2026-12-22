@@ -27,5 +27,8 @@ main:
   - title: "Activities"
     url: /activities/
 
+  - title: "Blog"
+    url: /year-archive/
+
   - title: "CV"
     url: /files/Earl_Caballero_CV.pdf
