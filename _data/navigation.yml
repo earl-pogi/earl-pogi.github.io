@@ -24,5 +24,8 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Activities"
+    url: /activities/
+
   - title: "CV"
     url: /files/Earl_Caballero_CV.pdf
